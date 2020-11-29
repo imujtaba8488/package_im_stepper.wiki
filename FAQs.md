@@ -6,8 +6,16 @@ Yes, absolutely. All steppers have a `direction` property that can be set to eit
 
 **How can I decorate steppers ?**
 
-It's easy. All you need to do is to wrap a stepper within a `Container`, set and customize it `decoration` property and you are all good to go.
+It's easy. All you need to do is to wrap a stepper within a `Container`, set and customize it `decoration` property and you are all good to go. You can also wrap a stepper within BoxDecoration to achieve the same. Consider the following example:-
 
+```Dart
+Container(
+    decoration: BoxDecoration(
+        color: Colors.green,
+    ),
+    child: IconStepper(),
+)
+```
 
 
 
